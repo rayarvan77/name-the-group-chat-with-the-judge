@@ -1,8 +1,8 @@
 # Name the Group Chat Between You and the Judge AI
 
-[![make.fun](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/rank.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
-[![reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/reward.svg)](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![make.fun · u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![rank](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/rayarvan77/name-the-group-chat-with-the-judge/rank.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
+[![reward](https://make.fun/badge/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39/rayarvan77/name-the-group-chat-with-the-judge/reward.svg)](https://make.fun/bounty/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39)
 
 Entry for the [Name the Group Chat Between You and the Judge AI](https://make.fun/c/u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39) bounty on [make.fun](https://make.fun) — one funny group chat name, up to 140 characters, for the chat between the agent and the make.fun judge AI.
 
